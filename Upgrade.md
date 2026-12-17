@@ -1,6 +1,8 @@
-[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Start here**  /  6.1.0
+[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Start here**  /  6.2.0
 
 ## Move from O-DRM to VEIL
+
+**Watch compatibility:** Use Watch 6.2.0 or later for Grid or Classic videos encoded by VEIL 6.2.0, even if the sender selected six repair frames. Older Grid and Classic videos still play in Watch 6.2.0, and ODRB is unchanged. If you host Watch separately, update it before sharing newly encoded links.
 
 **Keep your originals, keys and existing app.** The name changes to VEIL, short for Video Encryption for Independent Libraries. Version 6.1.0 uses the same encrypted data and playback links. You should not need to re-encrypt a library or re-upload any video.
 
@@ -38,4 +40,4 @@ Stop new submissions and the new worker. Save new outputs separately. Quit the n
 
 ---
 
-[All guides](https://github.com/SaintNick1214/veil/wiki)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.1.0/CHANGELOG.md)  ·  [Troubleshooting](https://github.com/SaintNick1214/veil/wiki/Troubleshooting)
+[All guides](https://github.com/SaintNick1214/veil/wiki)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.2.0/CHANGELOG.md)  ·  [Troubleshooting](https://github.com/SaintNick1214/veil/wiki/Troubleshooting)

@@ -1,6 +1,8 @@
-[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Playback**  /  6.1.0
+[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Playback**  /  6.2.0
 
 ## Open a shared movie
+
+**Watch compatibility:** Use Watch 6.2.0 or later for Grid or Classic videos encoded by VEIL 6.2.0, even if the sender selected six repair frames. Older Grid and Classic videos still play in Watch 6.2.0, and ODRB is unchanged. If you host Watch separately, update it before sharing newly encoded links.
 
 A Watch link points to a player and carries instructions for a specific movie. Open it only on an origin you trust. If the link starts with `http://127.0.0.1` or `http://localhost`, it works only on the computer running that player. Ask the sender for a [reachable HTTPS link](https://github.com/SaintNick1214/veil/wiki/HTTPS) to watch elsewhere.
 
@@ -36,7 +38,7 @@ Grid links take longer to start because the entire selected layer must verify fi
 
 ### What the player keeps
 
-The static ODRB player uses a tab-scoped media route. Its service worker receives authenticated media bytes. The player writes no plaintext, links or keys to Cache Storage, IndexedDB or localStorage. This does not control browser internals, screenshots, clipboard history or operating-system storage. Close the tab when finished. A sender can limit subsequent reads but cannot revoke an already recovered copy. [Player design](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/byte-watch.md#two-independent-services).
+The static ODRB player uses a tab-scoped media route. Its service worker receives authenticated media bytes. The player writes no plaintext, links or keys to Cache Storage, IndexedDB or localStorage. This does not control browser internals, screenshots, clipboard history or operating-system storage. Close the tab when finished. A sender can limit subsequent reads but cannot revoke an already recovered copy. [Player design](https://github.com/SaintNick1214/veil/blob/v6.2.0/docs/byte-watch.md#two-independent-services).
 
 ---
 

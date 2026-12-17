@@ -1,16 +1,16 @@
 # VEIL · Video Encryption for Independent Libraries
 
-[**Download VEIL 6.1.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
+[**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
 
 ![Original, encrypted carrier and verified recovery of the same synthetic scene in VEIL](https://raw.githubusercontent.com/wiki/SaintNick1214/veil/images/panes.png)
 
-Encrypt a video on your computer, keep the key and see what a recipient can recover. The eight-second [Orbit sample](https://github.com/SaintNick1214/veil/blob/v6.1.0/static/orbit.mp4) is enough to try the entire local workflow.
+Encrypt a video on your computer, keep the key and see what a recipient can recover. The eight-second [Orbit sample](https://github.com/SaintNick1214/veil/blob/v6.2.0/static/orbit.mp4) is enough to try the entire local workflow.
 
 **What comes with the desktop app?** The portable app includes video comparison, Admin, Watch and signed local storage. The command-line encoder, library worker, hooks and Jellyfin plugin are **separate installs**.
 
 **Where will playback happen?** The built-in Watch and store work on **this computer only**. A phone opening `127.0.0.1` reaches the phone itself. For another device, use [a reachable HTTPS player and store](https://github.com/SaintNick1214/veil/wiki/HTTPS) or a [verified Stream watch link](https://github.com/SaintNick1214/veil/wiki/Cloudflare-Stream).
 
-**First launch** · [Run from source](https://github.com/SaintNick1214/veil/wiki/CLI#desktop-from-source) or use a verified archive. [Get VEIL 6.1.0](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0). In **Admin → Destinations → Local storage**, check for **Verified** and choose **Open Watch**. Start with a short sample to verify recovery locally before connecting a provider. Keep an independent backup of each movie key.
+**First launch** · [Run from source](https://github.com/SaintNick1214/veil/wiki/CLI#desktop-from-source) or use a verified archive. [Get VEIL 6.2.0](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0). In **Admin → Destinations → Local storage**, check for **Verified** and choose **Open Watch**. Start with a short sample to verify recovery locally before connecting a provider. Keep an independent backup of each movie key.
 
 ## Find your starting point
 
@@ -38,8 +38,8 @@ Encrypt a video on your computer, keep the key and see what a recipient can reco
 
 > **Before sharing** · A complete link with its key is enough to watch and keep the movie. For separate delivery, send the viewing key through another trusted channel. Expiry can stop new requests. It cannot erase copies.
 
-[Project overview](https://github.com/SaintNick1214/veil/blob/v6.1.0/README.md)  ·  [Verification reports](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.1.0/CHANGELOG.md)
+[Project overview](https://github.com/SaintNick1214/veil/blob/v6.2.0/README.md)  ·  [Verification reports](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.2.0/CHANGELOG.md)
 
 ### Technical references
 
-[Desktop walk-through](https://github.com/SaintNick1214/veil/blob/main/README-DESKTOP.md#try-it) · [Admin](https://github.com/SaintNick1214/veil/blob/main/docs/admin.md) · [Encoder and Watch](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/byte-watch.md) · [Providers](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/providers.md) · [Library handoff](https://github.com/SaintNick1214/veil/blob/main/docs/library.md) · [Worker and hooks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/queue.md) · [Compatibility evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)
+[Desktop walk-through](https://github.com/SaintNick1214/veil/blob/main/README-DESKTOP.md#try-it) · [Admin](https://github.com/SaintNick1214/veil/blob/main/docs/admin.md) · [Encoder and Watch](https://github.com/SaintNick1214/veil/blob/v6.2.0/docs/byte-watch.md) · [Providers](https://github.com/SaintNick1214/veil/blob/v6.2.0/docs/providers.md) · [Library handoff](https://github.com/SaintNick1214/veil/blob/main/docs/library.md) · [Worker and hooks](https://github.com/SaintNick1214/veil/blob/v6.2.0/docs/queue.md) · [Compatibility evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)

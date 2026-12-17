@@ -1,12 +1,12 @@
-[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Start here**  /  6.1.0
+[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Start here**  /  6.2.0
 
 ## Start the desktop app
 
-[**Download VEIL 6.1.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0) with `SHA256SUMS.txt`, or [run from source](https://github.com/SaintNick1214/veil/wiki/CLI#desktop-from-source).
+[**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0) with `SHA256SUMS.txt`, or [run from source](https://github.com/SaintNick1214/veil/wiki/CLI#desktop-from-source).
 
 Use video and audio you have permission to process. Confirm the rights for every destination and recipient.
 
-Open **How it works → Software and source** for the FFmpeg licenses and the self-contained codec source download. The matching ZIP is also in `_internal/codec/` on Mac and Linux or `app/codec/` on Windows. It is not needed for installation. Keep the folder together. See [the build and replacement instructions](https://github.com/SaintNick1214/veil/blob/v6.1.0/packaging/codecs/README.md).
+Open **How it works → Software and source** for the FFmpeg licenses and the self-contained codec source download. The matching ZIP is also in `_internal/codec/` on Mac and Linux or `app/codec/` on Windows. It is not needed for installation. Keep the folder together. See [the build and replacement instructions](https://github.com/SaintNick1214/veil/blob/v6.2.0/packaging/codecs/README.md).
 
 The portable download includes the comparison app, Admin, Watch, a read-only signed store, FFmpeg and the Grid helper. Install the [encoder](https://github.com/SaintNick1214/veil/wiki/CLI), [worker](https://github.com/SaintNick1214/veil/wiki/Queue), [hooks](https://github.com/SaintNick1214/veil/wiki/Hook-setup) and [library plugin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) separately if needed. You can start offline without an account.
 
