@@ -8,7 +8,7 @@
 | --- | --- |
 | **Desktop** | Comparison, local archives, Cloudflare Stream, Admin, built-in Watch and signed loopback storage. Extract the [portable archive](https://github.com/SaintNick1214/veil/wiki/Desktop) for your platform. |
 | **Separate downloads and source tools** | CLI, static Watch builds, Docker, local preview packages, object and video adapters, POSIX worker, submission clients and Jellyfin extension. |
-| **Since O-DRM 5.3.0** | [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) via the owner CLI and [additional Jellyfin Web, Plex and Silo checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md#verification). |
+| **Since O-DRM 5.3.0** | [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) via the owner CLI and [additional Jellyfin Web checks](https://github.com/SaintNick1214/veil/blob/main/docs/library.md#verification). |
 | **Migration tests** | [Upgrade, rollback and compatibility](https://github.com/SaintNick1214/veil/wiki/Upgrade) using local synthetic media. See [how to repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing). |
 | **Unverified** | A passing check applies to the configuration and version tested. Check each service and client independently. |
 
@@ -73,12 +73,11 @@ The local and Stream times used a warm Chromium player on different network path
 | Component | What passed | Limits |
 | --- | --- | --- |
 | [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) 10.11.5 and 12.4.0 | Jellyfin Web sign-in, mapped link, separate key, audio decoding, captions, seek and full restore. | Withdraw the map before changing a file. Equal size and mtime retained the old link. Direct Play still serves the original. |
-| [Plex and Silo](https://github.com/SaintNick1214/veil/wiki/Companions) | Companion playback beside unclaimed Plex 1.43.6.11212 and Silo build 3532. The Silo scan found the synthetic movie. Direct HTML with file and text keys passed separately on macOS Chrome 152. | No Plex account claim, signed-in Plex scan or native Plex or Silo plugin playback. |
 | [Sonarr](https://github.com/SaintNick1214/veil/wiki/Sonarr) 4.0.20.3014 and [Radarr](https://github.com/SaintNick1214/veil/wiki/Radarr) 7.0.3.10918 | Tagged imports and replacements in disposable service images. | Successful import events only. Validate your tags and file mounts. |
 | [NZBGet](https://github.com/SaintNick1214/veil/wiki/NZBGet) 26.3 and [SABnzbd](https://github.com/SaintNick1214/veil/wiki/SABnzbd) 5.2.0 | Successful standalone completion and excluded-category checks with generated local fixtures. | Use the downstream importer instead if it manages the library. |
 | [Queue and worker](https://github.com/SaintNick1214/veil/wiki/Queue) | Six native dispatches, two unique outputs, four reuses, six exact restores. Separate hard-link, retry and scope tests. | One local POSIX worker. Network filesystems and distributed workers unverified. |
 
-[Service fixtures](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/hook-clients.md#verify-native-import-and-completion-events) · [Playback evidence](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/compatibility.md) · [Repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing)
+[Service fixtures](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/hook-clients.md#verify-native-import-and-completion-events) · [Playback evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md) · [Repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing)
 
 ---
 

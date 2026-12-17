@@ -54,13 +54,12 @@ The test starts temporary listeners on loopback. It uses isolated profiles, gene
 | Area | Additional check |
 | --- | --- |
 | Desktop and release archive | [Build guide](https://github.com/SaintNick1214/veil/blob/v6.1.0/packaging/BUILD.md) and `python tests/portable_smoke.py /path/to/extracted-app --require-playback --slow-discard` on the matching OS |
-| Admin, credential handling and defaults | [Owner tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/admin.md#run-the-checks), including `python tests/owner_routing.py` |
+| Admin, credential handling and defaults | [Owner tests](https://github.com/SaintNick1214/veil/blob/main/docs/admin.md#run-the-checks), including `python tests/owner_routing.py` |
 | Static player and mobile | [Range tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/safari-ranges.md) and [simulator checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/mobile-checks.md) |
 | Storage | `python tests/rustfs_local.py` in a disposable Docker environment, then [a whole-file check](https://github.com/SaintNick1214/veil/wiki/Encode-and-restore) |
 | Docker and native packages | `python tests/compose_local.py` and [package verification](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/deployment.md#verification) |
 | Queue and native dispatch | `python tests/queue_container.py` and the [isolated service fixtures](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/hook-clients.md#reproduce-native-checks) |
-| Jellyfin | [Plugin checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md#verification) · [Two-version Web checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md#earlier-linux-x86-64-tests-and-two-server-releases) |
-| Plex and Silo | [Direct HTML check](https://github.com/SaintNick1214/veil/wiki/Companions#check-direct-file-opening-without-a-server-installation) · [Independent companion checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md#plex-and-silo-companion-qualification) |
+| Jellyfin | [Plugin checks](https://github.com/SaintNick1214/veil/blob/main/docs/library.md#verification) · [Two-version Web checks](https://github.com/SaintNick1214/veil/blob/main/docs/library.md#earlier-linux-x86-64-tests-and-two-server-releases) |
 | Video adapter | [Offline Grid recovery](https://github.com/SaintNick1214/veil/wiki/Provider-CLI#offline-first) and [provider tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/tests/provider_checks.py) |
 
 Several optional Docker harnesses use the local Unix socket at `/var/run/docker.sock`. Verify that it belongs to a disposable test engine before running them. Some integration tests build or pull images. Live provider scripts can create assets or incur charges. Use them only for a separately authorized, scoped test.

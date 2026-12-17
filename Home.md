@@ -22,7 +22,7 @@ Encrypt a video on your computer, keep the key and see what a recipient can reco
 | Configure services and monitor processing | [Admin Center](https://github.com/SaintNick1214/veil/wiki/Admin) · [Jobs and recovery](https://github.com/SaintNick1214/veil/wiki/Jobs) · [Security and backups](https://github.com/SaintNick1214/veil/wiki/Security) |
 | Put encrypted data in object storage | [S3 and RustFS](https://github.com/SaintNick1214/veil/wiki/S3) · [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) (CLI) · [Self-host Watch](https://github.com/SaintNick1214/veil/wiki/HTTPS) |
 | Use a provider that converts uploaded video | [Cloudflare Stream](https://github.com/SaintNick1214/veil/wiki/Cloudflare-Stream) · [Mux](https://github.com/SaintNick1214/veil/wiki/Mux) · [PeerTube](https://github.com/SaintNick1214/veil/wiki/PeerTube) · [Grid provider CLI](https://github.com/SaintNick1214/veil/wiki/Provider-CLI) |
-| Open a library item in Watch | [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) · [Plex and Silo](https://github.com/SaintNick1214/veil/wiki/Companions) |
+| Open a library item in Watch | [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) |
 | Encrypt a finished import | [Queue and worker](https://github.com/SaintNick1214/veil/wiki/Queue) → [Hook setup](https://github.com/SaintNick1214/veil/wiki/Hook-setup) → [Sonarr](https://github.com/SaintNick1214/veil/wiki/Sonarr) or [Radarr](https://github.com/SaintNick1214/veil/wiki/Radarr) |
 | Process standalone completions | [NZBGet](https://github.com/SaintNick1214/veil/wiki/NZBGet) or [SABnzbd](https://github.com/SaintNick1214/veil/wiki/SABnzbd) |
 | Deploy headlessly | [Docker Compose](https://github.com/SaintNick1214/veil/wiki/Docker) · [Homebrew, apt and dnf](https://github.com/SaintNick1214/veil/wiki/Packages) |
@@ -38,8 +38,8 @@ Encrypt a video on your computer, keep the key and see what a recipient can reco
 
 > **Before sharing** · A complete link with its key is enough to watch and keep the movie. For separate delivery, send the viewing key through another trusted channel. Expiry can stop new requests. It cannot erase copies.
 
-[Project overview](https://github.com/SaintNick1214/veil/blob/v6.1.0/README.md)  ·  [Verification reports](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/compatibility.md)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.1.0/CHANGELOG.md)
+[Project overview](https://github.com/SaintNick1214/veil/blob/v6.1.0/README.md)  ·  [Verification reports](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.1.0/CHANGELOG.md)
 
 ### Technical references
 
-[Desktop walk-through](https://github.com/SaintNick1214/veil/blob/v6.1.0/README-DESKTOP.md#try-it) · [Admin](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/admin.md) · [Encoder and Watch](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/byte-watch.md) · [Providers](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/providers.md) · [Library handoff](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md) · [Worker and hooks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/queue.md) · [Compatibility evidence](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/compatibility.md)
+[Desktop walk-through](https://github.com/SaintNick1214/veil/blob/main/README-DESKTOP.md#try-it) · [Admin](https://github.com/SaintNick1214/veil/blob/main/docs/admin.md) · [Encoder and Watch](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/byte-watch.md) · [Providers](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/providers.md) · [Library handoff](https://github.com/SaintNick1214/veil/blob/main/docs/library.md) · [Worker and hooks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/queue.md) · [Compatibility evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md)

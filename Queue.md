@@ -81,7 +81,7 @@ In **Admin → Integrations**, configure **Local queue** and the desired sources
 
 Keep inbox, owner, inputs and objects separate. Make owner state mode 0700. Mount the inputs read-only for the worker. The submitter needs access to its selected input and inbox only. Configure `ODRM_QUEUE_CONFIG` in both environments. Run `odrm queue work --follow --interval 5` under the owner account. Use one worker per local state directory.
 
-Watch playback requires browser-compatible media. For a separate compatible track, use [manual encoding](https://github.com/SaintNick1214/veil/wiki/Encode-and-restore). For a mapped link, continue to [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) or [Plex and Silo](https://github.com/SaintNick1214/veil/wiki/Companions).
+Watch playback requires browser-compatible media. For a separate compatible track, use [manual encoding](https://github.com/SaintNick1214/veil/wiki/Encode-and-restore). For a mapped link, continue to [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin).
 
 ---
 

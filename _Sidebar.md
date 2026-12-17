@@ -37,7 +37,6 @@
 - [NZBGet](https://github.com/SaintNick1214/veil/wiki/NZBGet)
 - [SABnzbd](https://github.com/SaintNick1214/veil/wiki/SABnzbd)
 - [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin)
-- [Plex and Silo](https://github.com/SaintNick1214/veil/wiki/Companions)
 
 **Deploy**
 
