@@ -1,0 +1,3 @@
+---
+
+**VEIL**  ·  [Guides](https://github.com/SaintNick1214/veil/wiki)  ·  [Compatibility](https://github.com/SaintNick1214/veil/wiki/Compatibility)  ·  [Get help](https://github.com/SaintNick1214/veil/wiki/Troubleshooting)  ·  [Version changes](https://github.com/SaintNick1214/veil/blob/v6.1.0/CHANGELOG.md)  ·  [Source](https://github.com/SaintNick1214/veil/blob/v6.1.0/README.md)  ·  [Personal license](https://github.com/SaintNick1214/veil/blob/v6.1.0/LICENSE)  ·  [Commercial use](https://github.com/SaintNick1214/veil/blob/v6.1.0/COMMERCIAL.md)  ·  [Component licenses](https://github.com/SaintNick1214/veil/blob/v6.1.0/THIRD_PARTY.md)

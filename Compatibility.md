@@ -1,0 +1,85 @@
+[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Reference**  /  6.1.0
+
+## What is available?
+
+**VEIL 6.1.0** · [Downloads and checksums](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0). Use the package checks below to choose a download. The later tables show earlier device and service tests separately.
+
+| Availability | Scope |
+| --- | --- |
+| **Desktop** | Comparison, local archives, Cloudflare Stream, Admin, built-in Watch and signed loopback storage. Extract the [portable archive](https://github.com/SaintNick1214/veil/wiki/Desktop) for your platform. |
+| **Separate downloads and source tools** | CLI, static Watch builds, Docker, local preview packages, object and video adapters, POSIX worker, submission clients and Jellyfin extension. |
+| **Since O-DRM 5.3.0** | [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) via the owner CLI and [additional Jellyfin Web, Plex and Silo checks](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/library.md#verification). |
+| **Migration tests** | [Upgrade, rollback and compatibility](https://github.com/SaintNick1214/veil/wiki/Upgrade) using local synthetic media. See [how to repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing). |
+| **Unverified** | A passing check applies to the configuration and version tested. Check each service and client independently. |
+
+## VEIL 6.1.0 package checks
+
+All three extracted archives passed the same seven browser suites with synthetic media. These exercised MKV preview, saved keys, both carrier encoders, quality selection, a 5K original, multiple audio tracks, subtitles and the encrypted view. Four local transcode cases per platform recovered the protected payload exactly. A successful local test cannot predict a hosted rendition.
+
+| Download | Verified | Before you start |
+| --- | --- | --- |
+| [Apple Silicon](https://github.com/SaintNick1214/veil/wiki/Desktop#apple-silicon-mac) | The public ZIP matched its checksum. A fresh command-line download opened Watch from Admin, played signed ranges, sought and restored the exact original after restart. | Ad hoc signature. No Apple Developer ID signing or notarization. Safari download and first-open policy were not tested. |
+| [Windows x64](https://github.com/SaintNick1214/veil/wiki/Desktop#windows-x64) | Both launcher names resolved the installed Microsoft Visual C++ runtime. A simulated missing runtime displayed the prerequisite. | The ZIP is unsigned. Install the current Microsoft x64 runtime if prompted. |
+| [Linux x64](https://github.com/SaintNick1214/veil/wiki/Desktop#linux-x86-64) | The extracted application ran on Debian 13 x86-64. Local playback, Admin, signed reads, restart and recovery passed. | Use current glibc, libstdc++ and libgcc. The binaries reference glibc 2.38 and GLIBCXX_3.4.29. |
+| [Standalone Watch](https://github.com/SaintNick1214/veil/wiki/Watch) and [encoder](https://github.com/SaintNick1214/veil/wiki/CLI) | Separate and included keys, seeking, missing data, corruption, expiry and wrong-key rejection. An independent restore checked the complete file. | A playback session authenticates just the chunks it reads. Keep a separate key backup. |
+| [Jellyfin 0.1.1](https://github.com/SaintNick1214/veil/wiki/Jellyfin) | The independent rebuild reproduced the plugin archive. The DLL accepted a valid CLI-generated map and rejected expired and malformed entries. | The full server tests below are earlier runs. Withdraw the old map before replacing a movie. |
+
+Compare your download with the [published checksums](https://github.com/SaintNick1214/veil/releases/download/v6.1.0/SHA256SUMS.txt). [Repeat the package tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/packaging/BUILD.md#test-an-extracted-build) with a disposable library.
+
+## Earlier deployment and integration tests
+
+These measurements come from the O-DRM implementation carried into VEIL. Verify the specific client, host and provider account before relying on them.
+
+### Desktop, playback and deployment
+
+| Component | Evidence | Boundary |
+| --- | --- | --- |
+| [Desktop quick start](https://github.com/SaintNick1214/veil/wiki/Desktop) | Apple Silicon macOS and Windows x64 launch and local tests. Linux x64 exercised under emulation. | Native Linux hosting and Intel Mac builds are separate from that evidence. |
+| [Admin Center](https://github.com/SaintNick1214/veil/wiki/Admin) | Startup, busy ports, signed ranges, encrypted profile exchange, browser playback and worker snapshot. | The profile checks for Stream and Mux used mocked API responses. See the separate delivery tests below. |
+| [Watch and share](https://github.com/SaintNick1214/veil/wiki/Watch) | Chromium, separate key and included link, seek, wrong key, expiry, missing or corrupt data, CORS and ignored ranges. | Playback authenticates requested data. Run a full restore to check every original byte. |
+| [Mobile and Safari](https://github.com/SaintNick1214/veil/wiki/Mobile) | Safari on iOS 26.5 and 27.0 simulators. One physical iPhone Wi-Fi check confirmed included-key playback, a caption, seeking and audible sync. | Physical separate-key entry, cellular, memory pressure and post-switch playback remain unverified. |
+| [Self-host Watch](https://github.com/SaintNick1214/veil/wiki/HTTPS) and [Docker Compose](https://github.com/SaintNick1214/veil/wiki/Docker) | Loopback Compose, nginx, local Caddy TLS, HTTP/2 and 16 browser contexts. | Remote capacity and availability depend on deployment. |
+| [Homebrew, apt and dnf](https://github.com/SaintNick1214/veil/wiki/Packages) | Apple Silicon Homebrew, Debian 13 and Fedora 43 ARM64 install, tests and removal. | Local unsigned packages. RHEL, legacy yum and Intel Homebrew unverified. |
+
+### Destinations
+
+| Path | Evidence | Boundary |
+| --- | --- | --- |
+| [Local storage](https://github.com/SaintNick1214/veil/wiki/Local-storage) | Signed HTTP 206, expiry, correct origin, browser seek and independent exact restore. | The desktop service is reachable on the same computer only. |
+| [S3 and RustFS](https://github.com/SaintNick1214/veil/wiki/S3) | RustFS tested with 700 MB playback and 5 GiB multipart transfer. | AWS S3 and MinIO deployments need their own privacy, hash, CORS and range checks. |
+| [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) Standard · CLI | One private conditional write, three signed readbacks, browser seek, exact movie and WebVTT restore, denied anonymous access and expired grants. | Single default account endpoint and loopback Watch origin. R2 multipart and physical-device R2 playback unverified. |
+| [Cloudflare Stream](https://github.com/SaintNick1214/veil/wiki/Cloudflare-Stream) | Signed HLS, thumbnails, expiry and exact recovery at 1080p and 720p for one sample. Interrupted two-part tus tested below the normal switch. | 480p, 360p and 240p each yielded 0 of 109 records. The automatic 200 MB switch used a mock. |
+| [Mux](https://github.com/SaintNick1214/veil/wiki/Mux) | Signed highest static 1080p MP4, expiring range access, full digest and Chromium playback. | Requires an opt-in Watch build. Live mobile delivery unverified. |
+| [PeerTube](https://github.com/SaintNick1214/veil/wiki/PeerTube) | Experimental owner recovery on 9.0.1. Retained 1080p H.264 passed. | 720p transcode failed. No direct Watch link from this adapter. |
+| YouTube | No supported adapter. | No official permitted upload-to-retrieval path qualified for this format. |
+
+### How much did delivery cost in bytes?
+
+One **24-second 720p movie** measured **10,534,026 bytes**. The signed object added 1,848 bytes. The Grid carrier was **109 seconds at 1080p**. Both providers received the same carrier. The links below explain the setup and its limits.
+
+| Path | Stored or uploaded bytes | Delivered media for full recovery | First picture |
+| --- | ---: | ---: | ---: |
+| Local byte object | 10,535,874 | 10,535,874 for one complete object read | 131 ms after 393,816 bytes |
+| Stream 1080p | 16,053,404 | 43,266,468 | 11,845 ms |
+| Stream 720p | 16,053,404 | 98,405,463 | Unmeasured live |
+| Mux 1080p static | 16,053,404 | 43,435,441 | Owner CLI in this comparison |
+
+The local and Stream times used a warm Chromium player on different network paths. A full object read is shown for size comparison. The local player fetched only 1,704,696 bytes through its first seek. Grid required the complete verified layer first. **Lower resolution can cost more and recover less.** Use [Quality and size](https://github.com/SaintNick1214/veil/wiki/Quality-and-size) and measure the actual rendition.
+
+[Same-input delivery test](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/live-providers.md) · [Object transfer tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/object-qualification.md) · [Mux browser tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/mux-watch.md)
+
+### Library and import services
+
+| Component | What passed | Limits |
+| --- | --- | --- |
+| [Jellyfin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) 10.11.5 and 12.4.0 | Jellyfin Web sign-in, mapped link, separate key, audio decoding, captions, seek and full restore. | Withdraw the map before changing a file. Equal size and mtime retained the old link. Direct Play still serves the original. |
+| [Plex and Silo](https://github.com/SaintNick1214/veil/wiki/Companions) | Companion playback beside unclaimed Plex 1.43.6.11212 and Silo build 3532. The Silo scan found the synthetic movie. Direct HTML with file and text keys passed separately on macOS Chrome 152. | No Plex account claim, signed-in Plex scan or native Plex or Silo plugin playback. |
+| [Sonarr](https://github.com/SaintNick1214/veil/wiki/Sonarr) 4.0.20.3014 and [Radarr](https://github.com/SaintNick1214/veil/wiki/Radarr) 7.0.3.10918 | Tagged imports and replacements in disposable service images. | Successful import events only. Validate your tags and file mounts. |
+| [NZBGet](https://github.com/SaintNick1214/veil/wiki/NZBGet) 26.3 and [SABnzbd](https://github.com/SaintNick1214/veil/wiki/SABnzbd) 5.2.0 | Successful standalone completion and excluded-category checks with generated local fixtures. | Use the downstream importer instead if it manages the library. |
+| [Queue and worker](https://github.com/SaintNick1214/veil/wiki/Queue) | Six native dispatches, two unique outputs, four reuses, six exact restores. Separate hard-link, retry and scope tests. | One local POSIX worker. Network filesystems and distributed workers unverified. |
+
+[Service fixtures](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/hook-clients.md#verify-native-import-and-completion-events) · [Playback evidence](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/compatibility.md) · [Repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing)
+
+---
+
+[All guides](https://github.com/SaintNick1214/veil/wiki)  ·  [Security and backups →](https://github.com/SaintNick1214/veil/wiki/Security)
