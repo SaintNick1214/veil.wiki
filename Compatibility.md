@@ -1,8 +1,14 @@
-[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Reference**  /  6.1.0
+[VEIL](https://github.com/SaintNick1214/veil/wiki)  /  **Reference**
 
 ## What is available?
 
-**VEIL 6.1.0** · [Downloads and checksums](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0). Use the package checks below to choose a download. The later tables show earlier device and service tests separately.
+Start with the [latest VEIL release](https://github.com/SaintNick1214/veil/releases/latest) for the portable app, standalone Watch and encoder. Check the download against the `SHA256SUMS.txt` from that same release.
+
+**Update Watch before sharing new Grid or Classic carriers.** Carriers created by VEIL 6.2 use ODC6/ODC7 and need Watch 6.2 or later, even when encoded with six repair frames. Watch 6.2 still plays older ODC2–ODC5 carriers. ODRB encrypted byte storage is unchanged. See [Upgrade](https://github.com/SaintNick1214/veil/wiki/Upgrade) for replacing an older self-hosted Watch build.
+
+**Jellyfin 0.1.1 is separate.** Get the optional [Open in Watch plugin](https://github.com/SaintNick1214/veil/wiki/Jellyfin) from the [VEIL 6.1.0 release](https://github.com/SaintNick1214/veil/releases/tag/v6.1.0). It adds an external link for mapped items; it does not decrypt through Jellyfin’s normal Play button.
+
+The package and integration results below apply only to the versions and configurations tested.
 
 | Availability | Scope |
 | --- | --- |
@@ -24,7 +30,7 @@ All three extracted archives passed the same seven browser suites with synthetic
 | [Standalone Watch](https://github.com/SaintNick1214/veil/wiki/Watch) and [encoder](https://github.com/SaintNick1214/veil/wiki/CLI) | Separate and included keys, seeking, missing data, corruption, expiry and wrong-key rejection. An independent restore checked the complete file. | A playback session authenticates just the chunks it reads. Keep a separate key backup. |
 | [Jellyfin 0.1.1](https://github.com/SaintNick1214/veil/wiki/Jellyfin) | The independent rebuild reproduced the plugin archive. The DLL accepted a valid CLI-generated map and rejected expired and malformed entries. | The full server tests below are earlier runs. Withdraw the old map before replacing a movie. |
 
-Compare your download with the [published checksums](https://github.com/SaintNick1214/veil/releases/download/v6.1.0/SHA256SUMS.txt). [Repeat the package tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/packaging/BUILD.md#test-an-extracted-build) with a disposable library.
+Compare a **6.1.0** download with the [6.1.0 checksums](https://github.com/SaintNick1214/veil/releases/download/v6.1.0/SHA256SUMS.txt). [Repeat the package tests](https://github.com/SaintNick1214/veil/blob/main/packaging/BUILD.md#test-an-extracted-build) with a disposable library.
 
 ## Earlier deployment and integration tests
 
@@ -66,7 +72,7 @@ One **24-second 720p movie** measured **10,534,026 bytes**. The signed object ad
 
 The local and Stream times used a warm Chromium player on different network paths. A full object read is shown for size comparison. The local player fetched only 1,704,696 bytes through its first seek. Grid required the complete verified layer first. **Lower resolution can cost more and recover less.** Use [Quality and size](https://github.com/SaintNick1214/veil/wiki/Quality-and-size) and measure the actual rendition.
 
-[Same-input delivery test](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/live-providers.md) · [Object transfer tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/object-qualification.md) · [Mux browser tests](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/mux-watch.md)
+[Same-input delivery test](https://github.com/SaintNick1214/veil/blob/main/docs/live-providers.md) · [Object transfer tests](https://github.com/SaintNick1214/veil/blob/main/docs/object-qualification.md) · [Mux browser tests](https://github.com/SaintNick1214/veil/blob/main/docs/mux-watch.md)
 
 ### Library and import services
 
@@ -77,7 +83,7 @@ The local and Stream times used a warm Chromium player on different network path
 | [NZBGet](https://github.com/SaintNick1214/veil/wiki/NZBGet) 26.3 and [SABnzbd](https://github.com/SaintNick1214/veil/wiki/SABnzbd) 5.2.0 | Successful standalone completion and excluded-category checks with generated local fixtures. | Use the downstream importer instead if it manages the library. |
 | [Queue and worker](https://github.com/SaintNick1214/veil/wiki/Queue) | Six native dispatches, two unique outputs, four reuses, six exact restores. Separate hard-link, retry and scope tests. | One local POSIX worker. Network filesystems and distributed workers unverified. |
 
-[Service fixtures](https://github.com/SaintNick1214/veil/blob/v6.1.0/docs/hook-clients.md#verify-native-import-and-completion-events) · [Playback evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md) · [Repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing)
+[Service fixtures](https://github.com/SaintNick1214/veil/blob/main/docs/hook-clients.md#verify-native-import-and-completion-events) · [Playback evidence](https://github.com/SaintNick1214/veil/blob/main/docs/compatibility.md) · [Repeat the checks](https://github.com/SaintNick1214/veil/wiki/Contributing)
 
 ---
 
