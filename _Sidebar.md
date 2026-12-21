@@ -1,4 +1,4 @@
-**[VEIL](https://github.com/SaintNick1214/veil/wiki)  ·  6.1.0**
+**[VEIL](https://github.com/SaintNick1214/veil/wiki)**
 
 [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)
 
@@ -15,6 +15,7 @@
 **Playback**
 
 - [Watch and share](https://github.com/SaintNick1214/veil/wiki/Watch)
+- [YouTube extension](https://github.com/SaintNick1214/veil/wiki/YouTube) · 0.5.2 preview
 - [Local storage](https://github.com/SaintNick1214/veil/wiki/Local-storage)
 - [Self-host Watch](https://github.com/SaintNick1214/veil/wiki/HTTPS)
 - [Mobile and Safari](https://github.com/SaintNick1214/veil/wiki/Mobile)
