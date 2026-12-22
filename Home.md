@@ -1,6 +1,6 @@
 # VEIL · Video Encryption for Independent Libraries
 
-[**Browser extension**](#browser-extension)  ·  [**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
+[**Browser extension**](https://github.com/SaintNick1214/veil/wiki/Browser-extension)  ·  [**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
 
 ![Original, encrypted carrier and verified recovery of the same synthetic scene in VEIL](https://raw.githubusercontent.com/wiki/SaintNick1214/veil/images/panes.png)
 
