@@ -15,7 +15,8 @@
 **Playback**
 
 - [Watch and share](https://github.com/SaintNick1214/veil/wiki/Watch)
-- [Browser extension 0.5.6](https://github.com/SaintNick1214/veil/wiki/Browser-extension)
+- [Browser extension](https://github.com/SaintNick1214/veil/wiki/Browser-extension)
+- [Toolbar preview](https://github.com/SaintNick1214/veil/wiki/Browser-extension#toolbar-preview)
 - [YouTube](https://github.com/SaintNick1214/veil/wiki/YouTube) · [Plex Web](https://github.com/SaintNick1214/veil/wiki/Browser-extension#plex-web)
 - [Local storage](https://github.com/SaintNick1214/veil/wiki/Local-storage)
 - [Self-host Watch](https://github.com/SaintNick1214/veil/wiki/HTTPS)
