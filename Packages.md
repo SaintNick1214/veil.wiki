@@ -2,6 +2,8 @@
 
 ## Install the owner CLI and static player separately
 
+For Chrome or Firefox, use the [browser extension download and installation guide](https://github.com/SaintNick1214/veil/wiki/Browser-extension#download-and-install). The packages below serve the owner CLI and standalone Watch.
+
 These are **local preview packages** built from this checkout. The packages are separate from the [desktop downloads](https://github.com/SaintNick1214/veil/wiki/Desktop). Choose `odrm-local` for the owner CLI, `odrm-watch` for the static player, or both. You start the services explicitly. Keep objects, keys and worker state outside package directories.
 
 Use the [source checkout](https://github.com/SaintNick1214/veil/wiki/CLI#install-from-source) and run from its root. These builds do not require an activated Python environment. Use a clean shell for package checks so `command -v odrm` points to the installation you want to test.

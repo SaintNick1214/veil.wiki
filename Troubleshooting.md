@@ -23,9 +23,11 @@ Keep the original, matching key and any receipt. Start with the [Orbit sample](h
 - **Quality setting unavailable or output larger than expected** · Check the codec and mode. Compare prepared bytes, carrier bytes and delivered media separately. A whole-movie carrier can run far longer than its payload.
 - **Verified restore, browser cannot play it** · Check native browser codec support. [Add a compatible playback copy](https://github.com/SaintNick1214/veil/wiki/Encode-and-restore#add-an-optional-playback-copy) while keeping the original.
 
-### YouTube extension preview
+### Browser extension on YouTube, Plex Web and other sites
 
-If a VEIL upload still shows blocks, check the [0.5.2 install and playback steps](https://github.com/SaintNick1214/veil/wiki/YouTube#troubleshooting). Keep the extension vault unlocked, confirm visible-frame access for the exact watch site and restart the video from the beginning. Never post the viewing key or grant link.
+If you see only blocks, open VEIL and unlock **Device vault**. Check that the browser allows access to the page and detection is running. If Firefox shows **Website access needed** after an update, review the request and reload the video page. Start at the beginning with a single visible player. A grant must include the exact site.
+
+See the [extension troubleshooting table](https://github.com/SaintNick1214/veil/wiki/Browser-extension#troubleshooting) for missing frames, sound, seeking and access errors. Keep invitations, viewing keys and private links out of support reports.
 
 ### Watch, access and recovery
 

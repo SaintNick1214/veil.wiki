@@ -1,6 +1,6 @@
 # VEIL · Video Encryption for Independent Libraries
 
-[**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
+[**Browser extension 0.5.6**](https://github.com/SaintNick1214/veil/wiki/Browser-extension)  ·  [**Download VEIL 6.2.0**](https://github.com/SaintNick1214/veil/releases/tag/v6.2.0)  ·  [Upgrade from O-DRM](https://github.com/SaintNick1214/veil/wiki/Upgrade)  ·  [Install the desktop app](https://github.com/SaintNick1214/veil/wiki/Desktop)  ·  [Open a shared movie](https://github.com/SaintNick1214/veil/wiki/Watch)  ·  [Check support](https://github.com/SaintNick1214/veil/wiki/Compatibility)
 
 ![Original, encrypted carrier and verified recovery of the same synthetic scene in VEIL](https://raw.githubusercontent.com/wiki/SaintNick1214/veil/images/panes.png)
 
@@ -19,7 +19,7 @@ Encrypt a video on your computer, keep the key and see what a recipient can reco
 | Try the desktop app offline | [Desktop quick start](https://github.com/SaintNick1214/veil/wiki/Desktop) → [First movie](https://github.com/SaintNick1214/veil/wiki/First-movie) → [Quality and size](https://github.com/SaintNick1214/veil/wiki/Quality-and-size) |
 | Save an exact original and seek in the browser | [Command line](https://github.com/SaintNick1214/veil/wiki/CLI) → [Encode and restore](https://github.com/SaintNick1214/veil/wiki/Encode-and-restore) → [Local storage](https://github.com/SaintNick1214/veil/wiki/Local-storage) |
 | Watch a link somebody sent me | [Watch and share](https://github.com/SaintNick1214/veil/wiki/Watch) · [Mobile and Safari](https://github.com/SaintNick1214/veil/wiki/Mobile) · [Troubleshooting](https://github.com/SaintNick1214/veil/wiki/Troubleshooting) |
-| Play an authorized VEIL upload on its YouTube watch page | [YouTube playback in place](https://github.com/SaintNick1214/veil/wiki/YouTube) · Extension 0.5.2 source preview, separate from the desktop download |
+| Watch a VEIL movie on YouTube, Plex Web or another site | [Install browser extension 0.5.6](https://github.com/SaintNick1214/veil/wiki/Browser-extension) · [YouTube](https://github.com/SaintNick1214/veil/wiki/YouTube) · [Plex Web](https://github.com/SaintNick1214/veil/wiki/Browser-extension#plex-web) |
 | Configure services and monitor processing | [Admin Center](https://github.com/SaintNick1214/veil/wiki/Admin) · [Jobs and recovery](https://github.com/SaintNick1214/veil/wiki/Jobs) · [Security and backups](https://github.com/SaintNick1214/veil/wiki/Security) |
 | Put encrypted data in object storage | [S3 and RustFS](https://github.com/SaintNick1214/veil/wiki/S3) · [Cloudflare R2](https://github.com/SaintNick1214/veil/wiki/R2) (CLI) · [Self-host Watch](https://github.com/SaintNick1214/veil/wiki/HTTPS) |
 | Use a provider that converts uploaded video | [Cloudflare Stream](https://github.com/SaintNick1214/veil/wiki/Cloudflare-Stream) · [Mux](https://github.com/SaintNick1214/veil/wiki/Mux) · [PeerTube](https://github.com/SaintNick1214/veil/wiki/PeerTube) · [Grid provider CLI](https://github.com/SaintNick1214/veil/wiki/Provider-CLI) |
